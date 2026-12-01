@@ -1,0 +1,31 @@
+# Project 3: AI Customer Support Assistant
+
+## Overview
+This project builds a customer support automation assistant using Python. It analyzes customer messages, categorizes support requests, detects sentiment, identifies urgent tickets, and generates suggested responses.
+
+## Features
+- Automatic ticket categorization
+- Customer sentiment analysis
+- Urgency detection
+- Automated reply suggestions
+- Customer support dashboard
+- Ticket visualization
+- Automated business recommendations
+
+## Technologies Used
+- Python
+- Pandas
+- Matplotlib
+- Google Colab
+
+## Business Value
+This project demonstrates how Python-based automation can help businesses organize customer support requests, identify urgent issues, improve response efficiency, and analyze customer feedback.
+
+## Project Files
+- `Customer_Support_Assistant.ipynb` — notebook containing the customer support automation.
+
+## Project Status
+Completed
+
+## Disclaimer
+This is a demonstration project using sample customer messages and rule-based automation. It is not a fully trained AI model.
